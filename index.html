@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Soal Balok: Luas Permukaan</title>
+<meta name="claude:search" content="Latihan soal pilihan ganda bangun ruang Balok untuk siswa kelas VIII SMP, subtopik luas permukaan balok. Lima paket berisi 10 soal dengan penilaian otomatis, pembahasan, dan riwayat pengerjaan. Mirip kuis e-learning matematika.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--h:235;--bg:#f3f5fb;--sf:#fff;--tx:#18203a;--mu:#5b6880;--bd:#e0e5f0;--ac:hsl(var(--h) 72% 48%);--ac2:hsl(var(--h) 95% 95%);--ac3:hsl(var(--h) 82% 62%);--bt:#fff;--ok:#16a05a;--okb:#e2f7ea;--no:#d6336c;--nob:#fde8ef;--wn:#9a6700;--wnb:#fff4d6;--sh:0 1px 2px rgba(20,30,60,.05),0 10px 24px -12px rgba(20,30,60,.22);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1220;--sf:#161d30;--tx:#e9edf8;--mu:#98a4bd;--bd:#28324a;--ac:hsl(var(--h) 85% 72%);--ac2:hsl(var(--h) 38% 21%);--ac3:hsl(var(--h) 85% 64%);--bt:#0b1020;--ok:#4cd08a;--okb:#12301f;--no:#ff7aa8;--nob:#3a1a28;--wn:#f0c25a;--wnb:#3a3015;--sh:0 10px 24px -12px rgba(0,0,0,.7);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1220;--sf:#161d30;--tx:#e9edf8;--mu:#98a4bd;--bd:#28324a;--ac:hsl(var(--h) 85% 72%);--ac2:hsl(var(--h) 38% 21%);--ac3:hsl(var(--h) 85% 64%);--bt:#0b1020;--ok:#4cd08a;--okb:#12301f;--no:#ff7aa8;--nob:#3a1a28;--wn:#f0c25a;--wnb:#3a3015;--sh:0 10px 24px -12px rgba(0,0,0,.7);color-scheme:dark}
+[data-t=unsur]{--h:235}[data-t=luas]{--h:172}[data-t=volume]{--h:24}[data-t=kontekstual]{--h:332}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 360px at 50% -140px,hsl(var(--h) 90% 66%/.28),transparent 70%) no-repeat,var(--bg);color:var(--tx);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+#app{max-width:780px;margin:0 auto;padding:16px 14px 48px}
+h1{font-size:1.4rem;line-height:1.25;margin:.2rem 0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:1.08rem;margin:1.5rem 0 .1rem;font-weight:700}
+.m{color:var(--mu);margin:.1rem 0 .6rem;font-size:.92rem}
+.hero{display:flex;align-items:center;gap:14px;padding:18px;border-radius:22px;color:#fff;background:linear-gradient(135deg,hsl(var(--h) 72% 42%),hsl(calc(var(--h) + 42) 80% 54%));box-shadow:var(--sh);margin-bottom:12px}
+.hero .ic{flex:none;width:62px;height:62px;border-radius:18px;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.hero .tt{flex:1;min-width:0}.hero h1{color:#fff;margin:0}.hero .m{color:rgba(255,255,255,.88);margin:2px 0 0}
+.hero .lnk{color:#fff;background:rgba(255,255,255,.2);padding:6px 13px;border-radius:99px;font-size:.84rem;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 4px;font-size:.88rem;color:var(--mu)}
+.nav a{color:var(--ac);background:var(--sf);border:1px solid var(--bd);border-radius:99px;padding:5px 13px;text-decoration:none;font-weight:600;box-shadow:var(--sh)}
+.nav a:hover{border-color:var(--ac)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px}
+.c{position:relative;display:flex;flex-direction:column;gap:3px;background:var(--sf);border:1px solid var(--bd);border-radius:18px;padding:16px 14px 14px;color:inherit;text-decoration:none;box-shadow:var(--sh);overflow:hidden;transition:transform .15s,border-color .15s}
+.c::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--ac3),var(--ac))}
+.c:hover{transform:translateY(-2px);border-color:var(--ac)}.c strong{font-size:1.08rem}
+.b{display:inline-block;margin-top:8px;font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--ac2);color:var(--ac);align-self:flex-start}
+.b.ok{background:var(--okb);color:var(--ok)}.b.w{background:var(--wnb);color:var(--wn)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+button{font:inherit;cursor:pointer}
+.btn{border:0;background:linear-gradient(135deg,var(--ac3),var(--ac));color:var(--bt);border-radius:13px;padding:10px 18px;font-weight:700;box-shadow:0 8px 18px -10px var(--ac);transition:transform .12s}
+.btn:hover{transform:translateY(-1px)}
+.btn.s{background:transparent;color:var(--ac);border:1.5px solid var(--ac);box-shadow:none}.btn:disabled{opacity:.4;cursor:default;transform:none}
+.lnk{background:none;border:0;color:var(--ac);padding:4px 0;font-weight:700;text-decoration:none}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:16px;margin:14px 0;box-shadow:var(--sh)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.chip{width:38px;height:38px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font-weight:700}
+.chip.d{background:var(--ac2);border-color:var(--ac3);color:var(--ac)}.chip.cu{background:var(--ac);color:var(--bt);border-color:var(--ac);transform:scale(1.08)}
+.pg{height:8px;background:var(--bd);border-radius:9px;overflow:hidden}.pg i{display:block;height:100%;background:linear-gradient(90deg,var(--ac3),var(--ac));border-radius:9px}
+.q{font-size:1.08rem;font-weight:600;margin:6px 0 14px}
+.o{display:flex;gap:12px;width:100%;text-align:left;background:var(--sf);color:var(--tx);border:1.5px solid var(--bd);border-radius:14px;padding:12px 14px;margin:10px 0;align-items:center;transition:border-color .12s,background .12s}
+button.o:hover{border-color:var(--ac3)}
+.o b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ac2);color:var(--ac);display:grid;place-items:center;font-size:.88rem}
+.o.sel{border-color:var(--ac);background:var(--ac2)}.o.sel b{background:var(--ac);color:var(--bt)}
+.o.ok{border-color:var(--ok);background:var(--okb)}.o.ok b{background:var(--ok);color:#fff}
+.o.no{border-color:var(--no);background:var(--nob)}.o.no b{background:var(--no);color:#fff}
+.sv{font-size:.8rem;color:var(--ok);font-weight:600}
+.warn{background:var(--wnb);color:var(--wn);border-radius:12px;padding:10px 13px;margin:10px 0;font-size:.92rem}
+.sc{text-align:center}.sc .n{font-size:3.6rem;font-weight:800;line-height:1.1;background:linear-gradient(135deg,var(--ac3),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ex{font-size:.92rem;background:var(--bg);border-left:4px solid var(--ac3);border-radius:10px;padding:10px 12px;margin-top:10px}
+.tag{font-size:.8rem;font-weight:700}.tag.ok{color:var(--ok)}.tag.no{color:var(--no)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.hr{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;background:var(--sf);color:var(--tx);border:1px solid var(--bd);border-radius:14px;padding:11px 14px;margin:9px 0;box-shadow:var(--sh)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const SUB='luas',NP=5,PK=[1,2,3,4,5];
+document.documentElement.dataset.t=SUB;
+const FILES={"unsur": "balok-unsur.html", "luas": "balok-luas-permukaan.html", "volume": "balok-volume.html", "kontekstual": "balok-kontekstual.html"};
+const LV=['Dasar','Menengah','Menantang','Lanjutan','Tantangan'];
+const ICON='<svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 14l15-7 15 7v14l-15 7-15-7z" fill="rgba(255,255,255,.2)"/><path d="M5 14l15 7 15-7M20 21v14"/></svg>';
+const KEY='lsk:balok:'+SUB+':',mem={};
+const st={get(k){try{const v=localStorage.getItem(KEY+k);return v?JSON.parse(v):null}catch(e){return mem[k]?JSON.parse(mem[k]):null}},
+set(k,v){const s=JSON.stringify(v);try{localStorage.setItem(KEY+k,s)}catch(e){mem[k]=s}},
+del(k){try{localStorage.removeItem(KEY+k)}catch(e){}delete mem[k]}};
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function seed(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+const F=n=>{n=Math.round(n*100)/100;let[i,d]=String(n).split('.');i=i.replace(/\B(?=(\d{3})+(?!\d))/g,'.');return d?i+','+d:i};
+const Q=(q,a,w,e,u='',p='')=>{a=Math.round(a*100)/100;const ws=[];w.forEach(x=>{x=Math.round(x*100)/100;if(x>0&&x!==a&&!ws.includes(x))ws.push(x)});
+for(let k=1;ws.length<3&&k<60;k++){const c=Math.round(a+k*Math.max(1,a*.1));if(c!==a&&!ws.includes(c))ws.push(c)}
+return{q,a:p+F(a)+u,w:ws.slice(0,3).map(x=>p+F(x)+u),e}};
+const SUBS=[['unsur','Unsur-unsur','Sisi, rusuk, titik sudut, diagonal, dan bidang diagonal balok'],['luas','Luas Permukaan','Menghitung luas permukaan balok'],['volume','Volume','Menghitung volume dan kapasitas balok'],['kontekstual','Soal Kontekstual','Masalah sehari-hari yang melibatkan balok']];
+const NM=Object.fromEntries(SUBS.map(x=>[x[0],x[1]]));
+const NAV='<div class=nav><span>Topik lain:</span>'+SUBS.filter(x=>x[0]!=SUB).map(x=>'<a href="'+FILES[x[0]]+'">'+x[1]+'</a>').join('')+'</div>';
+// Unsur-unsur: "soal|benar|salah1|salah2|salah3|pembahasan" (balok ABCD.EFGH: ABCD alas, EFGH atas, E di atas A; AB = panjang, BC = lebar, AE = tinggi)
+const GEN={luas:[
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah balok berukuran panjang ${p} cm, lebar ${l} cm, dan tinggi ${t} cm. Luas permukaan balok tersebut adalah…`,2*s,[s,p*l*t,4*(p+l+t)],`L = 2(pl + pt + lt) = 2(${p*l} + ${p*t} + ${l*t}) = 2 × ${s} = ${F(2*s)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),L=2*(p*l+p*t+l*t);return Q(`Luas permukaan sebuah balok adalah ${F(L)} cm². Jika panjangnya ${p} cm dan lebarnya ${l} cm, tinggi balok tersebut adalah…`,t,[L/2-p*l,t+p,Math.round((L-p*l)/(p+l))],`L = 2(pl + pt + lt) → ${L/2} = ${p*l} + t(${p} + ${l}) → ${p+l}t = ${L/2-p*l} → t = ${t} cm`,' cm')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Jumlah panjang seluruh rusuk sebuah balok adalah ${4*(p+l+t)} cm. Jika panjangnya ${p} cm dan lebarnya ${l} cm, luas permukaan balok tersebut adalah…`,2*s,[s,p*l*t,4*s],`4(p + l + t) = ${4*(p+l+t)} → p + l + t = ${p+l+t} → t = ${t} cm. L = 2(${p*l} + ${p*t} + ${l*t}) = ${F(2*s)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah kotak berbentuk balok tanpa tutup berukuran ${p} cm × ${l} cm × ${t} cm. Luas permukaan kotak tersebut adalah…`,p*l+2*p*t+2*l*t,[2*s,s,2*p*l+p*t+l*t],`Tanpa tutup: L = pl + 2pt + 2lt = ${p*l} + ${2*p*t} + ${2*l*t} = ${F(p*l+2*p*t+2*l*t)} cm²`,' cm²')},
+({R})=>{const[a,b,c]=[[3,2,1],[4,3,2],[5,3,2],[3,2,2]][R(0,3)],k=R(1,3),q=a*b+a*c+b*c;return Q(`Perbandingan panjang, lebar, dan tinggi sebuah balok adalah ${a} : ${b} : ${c}. Jika jumlah panjang seluruh rusuknya ${4*k*(a+b+c)} cm, luas permukaan balok tersebut adalah…`,2*k*k*q,[k*k*q,2*k*q,a*b*c*k**3],`4k(${a} + ${b} + ${c}) = ${4*k*(a+b+c)} → k = ${k}. Ukurannya ${a*k} × ${b*k} × ${c*k} cm. L = 2(${a*b*k*k} + ${a*c*k*k} + ${b*c*k*k}) = ${F(2*k*k*q)} cm²`,' cm²')},
+({P,R})=>{const s=P(),t=R(2,9),L=2*s*s+4*s*t;return Q(`Sebuah balok memiliki alas berbentuk persegi dengan sisi ${s} cm dan tinggi ${t} cm. Luas permukaan balok tersebut adalah…`,L,[s*s+4*s*t,2*s*s+2*s*t,6*s*s],`L = 2s² + 4st = 2 × ${s*s} + 4 × ${s*t} = ${2*s*s} + ${4*s*t} = ${F(L)} cm²`,' cm²')},
+({R,pk})=>{const k=R(pk,pk+2),t=R(3,10),L=2*(12*k*k+7*k*t);return Q(`Alas sebuah balok berbentuk persegi panjang. Salah satu sisinya ${4*k} cm dan diagonalnya ${5*k} cm. Jika tinggi balok ${t} cm, luas permukaan balok tersebut adalah…`,L,[12*k*k+7*k*t,2*(12*k*k+5*k*t),12*k*k*t],`Sisi alas yang lain = √(${5*k}² − ${4*k}²) = ${3*k} cm. L = 2(${3*k}×${4*k} + ${3*k}×${t} + ${4*k}×${t}) = 2(${12*k*k} + ${3*k*t} + ${4*k*t}) = ${F(L)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah balok memiliki luas sisi alas ${p*l} cm², luas sisi depan ${p*t} cm², dan luas sisi samping ${l*t} cm². Luas permukaan balok tersebut adalah…`,2*s,[s,3*s,4*s],`Sisi-sisi yang berhadapan sama luas, jadi L = 2 × (${p*l} + ${p*t} + ${l*t}) = 2 × ${s} = ${F(2*s)} cm²`,' cm²')},
+({T3,R})=>{const[p,l,t]=T3(),d=R(1,4);return Q(`Sebuah balok berukuran ${p} cm × ${l} cm × ${t} cm. Jika tingginya ditambah ${d} cm, sedangkan panjang dan lebarnya tetap, luas permukaan balok bertambah sebesar…`,2*(p+l)*d,[2*p*l*d,(p+l)*d,2*(p+l+d)],`Luas permukaan = 2pl + 2(p + l)t. Hanya suku yang memuat t yang berubah, bertambah 2(p + l) × ${d} = 2 × ${p+l} × ${d} = ${2*(p+l)*d} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),a=2*(p*l+p*t+l*t);let s=Math.floor((p+l+t)/3)+1;if(6*s*s===a)s++;const b=6*s*s,d=Math.abs(a-b);return Q(`Sebuah balok berukuran ${p} cm × ${l} cm × ${t} cm dan sebuah kubus berusuk ${s} cm. Selisih luas permukaan kedua bangun ruang tersebut adalah…`,d,[a+b,d/2,Math.abs(a/2-b)],`Balok: 2(${p*l} + ${p*t} + ${l*t}) = ${F(a)} cm². Kubus: 6 × ${s}² = ${F(b)} cm². Selisih = ${F(Math.max(a,b))} − ${F(Math.min(a,b))} = ${F(d)} cm²`,' cm²')}
+
+]};
+const GEN2={luas:[
+({T3})=>{const[p,l,t]=T3();return Q(`Sebuah balok berukuran ${p} cm × ${l} cm × ${t} cm. Luas seluruh sisi tegaknya (tanpa alas dan tutup) adalah…`,2*(p+l)*t,[2*p*l,2*(p*l+p*t+l*t),(p+l)*t],`Sisi tegak: 2(p + l) × t = 2 × ${p+l} × ${t} = ${F(2*(p+l)*t)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Dua balok identik berukuran ${p} cm × ${l} cm × ${t} cm direkatkan pada sisi berukuran ${p} cm × ${l} cm hingga membentuk satu balok. Luas permukaan balok gabungan adalah…`,4*s-2*p*l,[4*s,4*s-p*l,2*s],`Balok gabungan berukuran ${p} × ${l} × ${2*t}. L = 2(${p*l} + ${p*2*t} + ${l*2*t}) = ${F(4*s-2*p*l)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah balok berukuran ${p} cm × ${l} cm × ${t} cm. Jika setiap ukurannya diperbesar 2 kali, luas permukaan balok yang baru adalah…`,8*s,[4*s,16*s,6*s],`Luas semula = 2 × ${s} = ${F(2*s)} cm². Ukuran 2 kali → luas 2² = 4 kali = ${F(8*s)} cm²`,' cm²')},
+({R})=>{const k=R(1,3),t=R(3,10);return Q(`Alas sebuah balok berbentuk persegi panjang dengan lebar ${5*k} cm dan diagonal ${13*k} cm. Jika tinggi balok ${t} cm, luas permukaan balok tersebut adalah…`,2*(60*k*k+17*k*t),[60*k*k+17*k*t,2*(60*k*k+13*k*t),120*k*k*t],`Panjang alas = √(${13*k}² − ${5*k}²) = ${12*k} cm. L = 2(${60*k*k} + ${12*k*t} + ${5*k*t}) = 2(${60*k*k} + ${17*k*t}) = ${F(2*(60*k*k+17*k*t))} cm²`,' cm²')},
+({P})=>{const a=P();return Q(`Sebuah balok berukuran ${4*a} cm × ${2*a} cm × ${a} cm. Luas permukaan balok tersebut adalah…`,28*a*a,[14*a*a,24*a*a,8*a**3],`L = 2(${8*a*a} + ${4*a*a} + ${2*a*a}) = 2 × ${14*a*a} = ${F(28*a*a)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah balok berukuran ${p} cm × ${l} cm × ${t} cm dipotong menjadi dua balok yang sama besar dengan bidang potong sejajar sisi ${l} cm × ${t} cm. Jumlah luas permukaan kedua balok kecil adalah…`,2*s+2*l*t,[2*s,2*s+l*t,4*s],`Luas semula = 2 × ${s} = ${F(2*s)} cm². Pemotongan menambah 2 sisi baru berukuran ${l} × ${t} = ${l*t} cm². Jumlah = ${F(2*s)} + ${F(2*l*t)} = ${F(2*s+2*l*t)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),L=2*(p*l+p*t+l*t),A=p*l;return Q(`Luas permukaan sebuah balok adalah ${F(L)} cm² dan luas sisi alasnya ${F(A)} cm². Luas seluruh sisi tegak balok tersebut adalah…`,L-2*A,[L-A,L/2-A,L-3*A],`Sisi tegak = luas permukaan − luas alas − luas atas = ${F(L)} − 2 × ${F(A)} = ${F(L-2*A)} cm²`,' cm²')},
+({T3})=>{const[p,l,t]=T3(),s=p*l+p*t+l*t;return Q(`Sebuah balok berukuran ${p} dm × ${l} dm × ${t} dm. Luas permukaan balok tersebut dalam m² adalah…`,2*s/100,[2*s,2*s/10,2*s/1000],`L = 2(${p*l} + ${p*t} + ${l*t}) = ${F(2*s)} dm². Karena 1 m² = 100 dm², L = ${F(2*s)} ÷ 100 = ${F(2*s/100)} m²`,' m²')},
+({R})=>{const k=R(2,9);return Q(`Kubus-kubus satuan berusuk 1 cm disusun menjadi balok berukuran 2 cm × 3 cm × ${k} cm. Luas permukaan balok tersebut adalah…`,12+10*k,[6*k+12,10*k+6,12*k],`L = 2(2·3 + 2·${k} + 3·${k}) = 2(6 + ${5*k}) = ${12+10*k} cm²`,' cm²')},
+({P})=>{const w=P();return Q(`Panjang sebuah balok dua kali lebarnya, sedangkan tingginya sama dengan lebarnya. Jika lebar balok ${w} cm, luas permukaan balok tersebut adalah…`,10*w*w,[8*w*w,12*w*w,6*w*w],`Ukurannya ${2*w} × ${w} × ${w} cm. L = 2(${2*w*w} + ${2*w*w} + ${w*w}) = 2 × ${5*w*w} = ${F(10*w*w)} cm²`,' cm²')}
+]};
+function build(sub,pk){
+const rnd=rng(seed('balok'+sub+pk)),R=(a,b)=>a+Math.floor(rnd()*(b-a+1)),[lo,hi]=[[2,8],[4,12],[8,20],[3,10],[10,25]][pk-1],P=()=>R(lo,hi),
+T3=()=>{let a;do a=[P(),P(),P()];while(new Set(a).size<3);return a.sort((x,y)=>y-x)},Z=a=>a[(pk-1)*2+R(0,1)];
+const L=sub=='unsur'?UN[pk-1].map(x=>{const p=x.split('|');return{q:p[0],a:p[1],w:p.slice(2,5),e:p[5]}}):(pk>3?GEN2:GEN)[sub].map(g=>g({R,P,T3,Z,pk}));
+return L.map(x=>{const o=[x.a,...x.w];for(let i=3;i>0;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return{q:x.q,o,a:o.indexOf(x.a),e:x.e}})}
+const $=id=>document.getElementById('app'),show=h=>{$().innerHTML=h;try{scrollTo(0,0)}catch(e){}};
+let cur=null;
+const when=t=>new Date(t).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function route(){const h=location.hash.slice(1),m=h.match(/^(unsur|luas|volume|kontekstual)-([1-9])$/);if(h=='riwayat')return showHist();if(m&&m[1]==SUB&&+m[2]<=NP)return openQ(m[1],+m[2]);showHome()}
+function showHome(){cur=null;const H=st.get('h')||[];
+let h=`<div class=hero><div class=ic>${ICON}</div><div class=tt><h1>Balok · ${NM[SUB]}</h1><p class=m>Bangun Ruang Sisi Datar · Kelas VIII</p></div><a class=lnk href="#riwayat">Riwayat (${H.length})</a></div><p class=m>Pilih paket. Jawabanmu tersimpan otomatis, jadi kamu bisa melanjutkan kapan saja.</p>`;
+h+=NAV;SUBS.filter(x=>x[0]==SUB).forEach(([id,nm,ds])=>{h+=`<h2>${nm}</h2><p class=m>${ds}</p><div class=g>`;
+PK.forEach(p=>{const d=st.get('d:'+id+p),b=H.filter(x=>x.s==id&&x.p==p).reduce((m,x)=>Math.max(m,x.sc),-1),
+tag=d?`<span class="b w">Lanjutkan · ${d.a.filter(x=>x!==null).length}/10</span>`:b>=0?`<span class="b ok">Skor terbaik ${b}</span>`:`<span class=b>Belum dikerjakan</span>`;
+h+=`<a class=c href="#${id}-${p}"><strong>Paket ${p}</strong><span class=m style="margin:0">10 soal · ${LV[p-1]}</span>${tag}</a>`});h+='</div>'});
+show(h)}
+function openQ(s,p){const d=st.get('d:'+s+p);cur={s,p,qs:build(s,p),a:d&&d.a&&d.a.length==10?d.a:Array(10).fill(null),i:d?Math.min(d.i||0,9):0,warn:0};drawQ()}
+function save(){st.set('d:'+cur.s+cur.p,{a:cur.a,i:cur.i})}
+function pick(j){cur.a[cur.i]=j;cur.warn=0;save();drawQ()}
+function go(i){cur.i=i;cur.warn=0;save();drawQ()}
+function drawQ(){const{s,p,qs,a,i}=cur,q=qs[i],n=a.filter(x=>x!==null).length;
+let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a><span class=sv>Tersimpan otomatis ✓</span></div><h1>${NM[s]} · Paket ${p}</h1>
+<div class=m>Terjawab ${n} dari 10</div><div class=pg><i style="width:${n*10}%"></i></div>
+<div class=chips>${qs.map((_,k)=>`<button class="chip ${k==i?'cu':a[k]!==null?'d':''}" onclick="go(${k})">${k+1}</button>`).join('')}</div>
+<div class=card><div class=m>Soal ${i+1} dari 10</div><p class=q>${q.q}</p>${q.o.map((t,j)=>`<button class="o ${a[i]===j?'sel':''}" onclick="pick(${j})"><b>${'ABCD'[j]}</b><span>${t}</span></button>`).join('')}</div>`;
+if(cur.warn)h+=`<div class=warn>Masih ada ${10-n} soal yang belum dijawab. Tekan “Selesai & Nilai” sekali lagi jika tetap ingin menilai.</div>`;
+h+=`<div class=bar><button class="btn s" onclick="go(${i-1})" ${i?'':'disabled'}>← Sebelumnya</button>${i<9?`<button class=btn onclick="go(${i+1})">Berikutnya →</button>`:`<button class=btn onclick="fin()">Selesai & Nilai</button>`}</div>
+${i<9?`<div class=row><button class="btn s" onclick="fin()">Selesai & Nilai</button></div>`:''}`;show(h)}
+function fin(){const n=cur.a.filter(x=>x===null).length;if(n&&!cur.warn){cur.warn=1;drawQ();return}
+const c=cur.a.filter((x,i)=>x===cur.qs[i].a).length,H=st.get('h')||[],en={s:cur.s,p:cur.p,t:Date.now(),sc:c*10,a:cur.a};
+H.unshift(en);st.set('h',H.slice(0,60));st.del('d:'+cur.s+cur.p);showRes(en,0)}
+function showRes(en,fromH){const qs=build(en.s,en.p),c=en.sc/10,msg=en.sc>=80?'Hebat! Pemahamanmu sudah sangat baik.':en.sc>=60?'Bagus! Pelajari lagi pembahasan soal yang salah.':'Ayo coba lagi setelah membaca pembahasan di bawah.';
+let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a></div><div class="card sc"><div class=m>${NM[en.s]} · Paket ${en.p}</div><div class=n>${en.sc}</div><div>${c} dari 10 soal benar</div><p class=m>${msg}</p>
+<div class=row><button class=btn onclick="redo('${en.s}',${en.p})">Ulangi paket</button><a class="btn s" style="text-decoration:none" href="${fromH?'#riwayat':'#'}">${fromH?'Ke riwayat':'Pilih paket lain'}</a></div></div><h2>Pembahasan</h2>`;
+qs.forEach((q,i)=>{const u=en.a[i],ok=u===q.a;h+=`<div class=card><span class="tag ${ok?'ok':'no'}">${ok?'✓ Benar':u===null?'✗ Tidak dijawab':'✗ Salah'}</span> · Soal ${i+1}<p class=q>${q.q}</p>
+${q.o.map((t,j)=>`<div class="o ${j==q.a?'ok':j===u?'no':''}"><b>${'ABCD'[j]}</b><span>${t}${j==q.a?' (jawaban benar)':j===u?' (jawabanmu)':''}</span></div>`).join('')}
+<div class=ex><b>Pembahasan:</b> ${q.e}</div></div>`});show(h)}
+function redo(s,p){st.del('d:'+s+p);if(location.hash=='#'+s+'-'+p)openQ(s,p);else location.hash=s+'-'+p}
+let hw=0;
+function revH(i){const H=st.get('h')||[];if(H[i])showRes(H[i],1)}
+function clrH(){if(!hw){hw=1;showHist();return}st.del('h');hw=0;showHist()}
+function showHist(){const H=st.get('h')||[];let h=`<div class=bar><a class=lnk href="#">← Daftar paket</a></div><h1>Riwayat Pengerjaan</h1><p class=m>Ketuk salah satu untuk melihat kembali pembahasannya.</p>`;
+h+=H.length?H.map((x,i)=>`<button class=hr onclick="revH(${i})"><span><b>${NM[x.s]} · Paket ${x.p}</b><br><span class=m>${when(x.t)}</span></span><b style="font-size:1.3rem;color:var(--ac)">${x.sc}</b></button>`).join('')+(hw?`<div class=warn>Semua riwayat akan dihapus. Tekan sekali lagi untuk melanjutkan.</div>`:'')+`<div class=row><button class="btn s" onclick="clrH()">Hapus semua riwayat</button></div>`:`<div class=card>Belum ada riwayat. Kerjakan satu paket dulu, ya.</div>`;show(h)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
